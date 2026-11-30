@@ -41,8 +41,10 @@ for _, med in medicaments.iterrows():
 
     texte = onglet.get_text("\n")
     texte = texte.replace("Imprimer", "")
+    texte = texte.replace("Redirection vers le haut de page", "")  # lien de navigation du site
     texte = re.sub(r"[ \t]+", " ", texte)         # espaces multiples -> un seul
     texte = re.sub(r"\n\s*\n+", "\n\n", texte)     # lignes vides multiples -> une seule
+    texte = re.sub(r"\n\s*·\s*\n\s*", "\n- ", texte)  # puces "·" isolées -> "- " devant la ligne
     texte = texte.strip()
 
     # En-tête : nom du médicament + source (exigé par la licence)

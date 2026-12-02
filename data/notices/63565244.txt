@@ -8,8 +8,6 @@ ANSM - Mis à jour le : 16/09/2026
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé
 
 (rapport amoxicilline/acide clavulanique : 8/1)
@@ -18,30 +16,14 @@ Amoxicilline/Acide clavulanique
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement cette notice avant de prendre ce médicament car elle contient des informations importantes pour vous.
-
-·
-
-Gardez cette notice. Vous pourriez avoir besoin de la relire.
-
-·
-
-Si vous avez d’autres questions, interrogez votre médecin ou votre pharmacien.
-
-·
-
-Ce médicament vous a été personnellement prescrit (ou a été prescrit à votre enfant). Ne le donnez pas à d’autres personnes. Il pourrait leur être nocif, même si les signes de leur maladie sont identiques aux vôtres.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
+- Gardez cette notice. Vous pourriez avoir besoin de la relire.
+- Si vous avez d’autres questions, interrogez votre médecin ou votre pharmacien.
+- Ce médicament vous a été personnellement prescrit (ou a été prescrit à votre enfant). Ne le donnez pas à d’autres personnes. Il pourrait leur être nocif, même si les signes de leur maladie sont identiques aux vôtres.
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
 Voir rubrique 4.
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1) et dans quels cas est-il utilisé ?
 
@@ -57,51 +39,23 @@ Que contient cette notice ?
 
 1. QU’EST-CE QUE AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1) ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 Classe pharmacothérapeutique : Association de pénicillines, y compris inhibiteurs de la bêta-lactamase - code ATC : J01CR02
 
 AUGMENTIN est un antibiotique qui tue les bactéries responsables des infections. Il contient deux molécules différentes, appelées amoxicilline et acide clavulanique. L’amoxicilline appartient à un groupe de médicaments appelés « pénicillines », qui peuvent parfois arrêter d’être efficaces (être inactivés). L’autre constituant actif (l’acide clavulanique) empêche cette inactivation.
 
 AUGMENTIN est utilisé chez l’adulte et chez l’enfant pour traiter les infections suivantes :
-
-·
-
-infections de l’oreille moyenne et des sinus,
-
-·
-
-infections des voies respiratoires,
-
-·
-
-infections des voies urinaires,
-
-·
-
-infections de la peau et des tissus mous, incluant les infections dentaires,
-
-·
-
-infections des os et des articulations.
+- infections de l’oreille moyenne et des sinus,
+- infections des voies respiratoires,
+- infections des voies urinaires,
+- infections de la peau et des tissus mous, incluant les infections dentaires,
+- infections des os et des articulations.
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1) ?
 
- Redirection vers le haut de page
-
 Ne prenez jamais AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé :
-
-·
-
-si vous êtes allergique à l’amoxicilline, à l’acide clavulanique, à la pénicilline ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,
-
-·
-
-si vous avez déjà présenté une réaction allergique grave (d’hypersensibilité) à un autre antibiotique. Ceci peut inclure une éruption cutanée ou un gonflement du visage ou du cou,
-
-·
-
-si vous avez déjà eu des problèmes au foie ou développé un ictère (jaunissement de la peau) lors de la prise d’un antibiotique.
+- si vous êtes allergique à l’amoxicilline, à l’acide clavulanique, à la pénicilline ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,
+- si vous avez déjà présenté une réaction allergique grave (d’hypersensibilité) à un autre antibiotique. Ceci peut inclure une éruption cutanée ou un gonflement du visage ou du cou,
+- si vous avez déjà eu des problèmes au foie ou développé un ictère (jaunissement de la peau) lors de la prise d’un antibiotique.
 
 è
 
@@ -114,18 +68,9 @@ Avertissements et précautions
 Adressez-vous à votre médecin ou pharmacien avant de prendre 
 AUGMENTIN 500 mg/62,5 mg
 , comprimé pelliculé si vous :
-
-·
-
-souffrez de mononucléose infectieuse,
-
-·
-
-êtes traité(e) pour des problèmes au foie ou aux reins,
-
-·
-
-n’urinez pas régulièrement.
+- souffrez de mononucléose infectieuse,
+- êtes traité(e) pour des problèmes au foie ou aux reins,
+- n’urinez pas régulièrement.
 
 En cas de doute, demandez conseil à votre médecin ou votre pharmacien avant de prendre AUGMENTIN.
 
@@ -191,21 +136,13 @@ Sans objet.
 
 3. COMMENT PRENDRE AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (rapport amoxicilline/acide clavulanique : 8/1) ?
 
- Redirection vers le haut de page
-
 Veillez à toujours prendre ce médicament en suivant exactement les indications de votre médecin ou pharmacien. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.
 
 Posologie
 
 Adultes et enfants de 40 kg et plus
-
-·
-
-Dose habituelle : 2 comprimés trois fois par jour
-
-·
-
-Dose inférieure : 2 comprimés deux fois par jour
+- Dose habituelle : 2 comprimés trois fois par jour
+- Dose inférieure : 2 comprimés deux fois par jour
 
 Enfants pesant moins de 40 kg
 
@@ -214,28 +151,13 @@ Les enfants âgés de 6 ans ou moins doivent de préférence être traités avec
 Demandez conseil à votre médecin ou à votre pharmacien si vous devez donner des comprimés d'AUGMENTIN à des enfants pesant moins de 40 kg.
 
 Patients souffrant de problèmes rénaux et hépatiques
-
-·
-
-En cas de problèmes rénaux, une adaptation de la posologie peut être nécessaire. Le médecin pourra prescrire un dosage différent ou un autre médicament. 
-
-·
-
-En cas de problèmes au foie, des analyses de sang plus fréquentes pourront être nécessaires afin de vérifier le fonctionnement de votre foie.
+- En cas de problèmes rénaux, une adaptation de la posologie peut être nécessaire. Le médecin pourra prescrire un dosage différent ou un autre médicament. 
+- En cas de problèmes au foie, des analyses de sang plus fréquentes pourront être nécessaires afin de vérifier le fonctionnement de votre foie.
 
 Mode d’administration
-
-·
-
-Avalez les comprimés entiers avec un verre d’eau au début d’un repas ou un peu avant.
-
-·
-
-Répartissez les prises de manière régulière au cours de la journée ; elles doivent être espacées d’au moins 4 heures. Ne prenez pas 2 doses en 1 heure.
-
-·
-
-Ne prenez pas AUGMENTIN pendant plus de 2 semaines. Si vos symptômes persistent, consultez de nouveau un médecin.
+- Avalez les comprimés entiers avec un verre d’eau au début d’un repas ou un peu avant.
+- Répartissez les prises de manière régulière au cours de la journée ; elles doivent être espacées d’au moins 4 heures. Ne prenez pas 2 doses en 1 heure.
+- Ne prenez pas AUGMENTIN pendant plus de 2 semaines. Si vos symptômes persistent, consultez de nouveau un médecin.
 
 Si vous avez pris plus d’AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé que vous n’auriez dû 
 
@@ -253,8 +175,6 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
 
 Ce médicament peut entrainer les effets indésirables mentionnés ci-dessous.
@@ -263,35 +183,17 @@ Réactions nécessitant une attention particulière
 
 Réactions allergiques
  :
-
-·
-
-éruption cutanée,
-
-·
-
-inflammation des vaisseaux sanguins (
+- éruption cutanée,
+- inflammation des vaisseaux sanguins (
 vascularite
 ) pouvant apparaître sous la forme de taches rouges ou violettes sur la peau, mais pouvant également toucher d’autres parties du corps,
-
-·
-
-fièvre, douleurs articulaires, ganglions dans le cou, l’aisselle et l’aine,
-
-·
-
-gonflement, parfois du visage ou de la bouche (
+- fièvre, douleurs articulaires, ganglions dans le cou, l’aisselle et l’aine,
+- gonflement, parfois du visage ou de la bouche (
 angio-œdème
 ), entraînant des difficultés respiratoires,
-
-·
-
-malaise brutal avec chute de la pression artérielle
+- malaise brutal avec chute de la pression artérielle
 ,
-
-·
-
-douleurs 
+- douleurs 
 thoraciques dans un contexte de réactions allergiques, qui peuvent être le symptôme d'un infarctus du myocarde déclenché par une allergie (
 syndrome de Kounis
 ).
@@ -306,30 +208,12 @@ Lymphohistiocytose hémophagocytaire (LHH)
 , une affection au cours de laquelle le système immunitaire fabrique un trop grand nombre de cellules combattant les infections, appelées histiocytes et lymphocytes.
 
 Les symptômes peuvent inclure :
-
-·
-
-fièvre
-
-·
-
-éruption cutanée
-
-·
-
-problèmes liés aux nerfs, tels que des tremblements, un état confusionnel
-
-·
-
-gonflement des ganglions lymphatiques
-
-·
-
-problèmes respiratoires
-
-·
-
-bleus survenant plus facilement.
+- fièvre
+- éruption cutanée
+- problèmes liés aux nerfs, tels que des tremblements, un état confusionnel
+- gonflement des ganglions lymphatiques
+- problèmes respiratoires
+- bleus survenant plus facilement.
 
 è
 
@@ -357,80 +241,44 @@ demandez conseil le plus tôt possible à votre médecin.
 Effets indésirables très fréquents
 
 Ils peuvent affecter plus d’une personne sur 10 :
-
-·
-
-diarrhée (chez les adultes).
+- diarrhée (chez les adultes).
 
 Effets indésirables fréquents
 
 Ils peuvent affecter moins de 1 personne sur 10 :
-
-·
-
-muguet (affection due à un champignon, le 
+- muguet (affection due à un champignon, le 
 candida
 , qui se développe dans le vagin, la bouche ou les plis cutanés),
-
-·
-
-nausées, en particulier aux doses élevées.
+- nausées, en particulier aux doses élevées.
 
 è
 
 si vous ou votre enfant présentez ces effets indésirables,
 
 administrez AUGMENTIN avant les repas.
-
-·
-
-vomissements,
-
-·
-
-diarrhée (chez les enfants).
+- vomissements,
+- diarrhée (chez les enfants).
 
 Effets indésirables peu fréquents
 
 Ils peuvent affecter moins de 1 personne sur 100 : 
-
-·
-
-éruption cutanée, démangeaisons,
-
-·
-
-éruption cutanée en saillie avec démangeaisons (
+- éruption cutanée, démangeaisons,
+- éruption cutanée en saillie avec démangeaisons (
 urticaire
 ),
-
-·
-
-indigestion,
-
-·
-
-étourdissements,
-
-·
-
-maux de tête.
+- indigestion,
+- étourdissements,
+- maux de tête.
 
 Effets indésirables peu fréquents pouvant être mis en évidence par les analyses de sang :
-
-·
-
-augmentation de certaines substances (
+- augmentation de certaines substances (
 enzymes
 ) produites par le foie.
 
 Effets indésirables rares
 
 Ils peuvent affecter moins de 1 personne sur 1 000 :
-
-·
-
-éruption cutanée, pouvant former des cloques et ressemblant à de petites taches (points noirs centraux entourés d’une zone plus pâle, avec un anneau sombre tout autour : 
+- éruption cutanée, pouvant former des cloques et ressemblant à de petites taches (points noirs centraux entourés d’une zone plus pâle, avec un anneau sombre tout autour : 
 érythème polymorphe
 ).
 
@@ -441,41 +289,20 @@ si vous remarquez un de ces symptômes,
 contactez un médecin en urgence.
 
 Effets indésirables rares pouvant être mis en évidence par les analyses de sang :
-
-·
-
-faible nombre de cellules participant à la coagulation sanguine (
+- faible nombre de cellules participant à la coagulation sanguine (
 plaquettes
 ),
-
-·
-
-faible nombre de globules blancs.
+- faible nombre de globules blancs.
 
 Autres effets indésirables
 
 D’autres effets indésirables ont été observés chez un très petit nombre de personnes, mais leur fréquence exacte est inconnue :
-
-·
-
-réactions allergiques (voir ci-dessus),
-
-·
-
-affection grave du système immunitaire (voir ci-dessus),
-
-·
-
-inflammation du gros intestin (voir ci-dessus),
-
-·
-
-inflammation des membranes enveloppant le cerveau et la moelle épinière 
+- réactions allergiques (voir ci-dessus),
+- affection grave du système immunitaire (voir ci-dessus),
+- inflammation du gros intestin (voir ci-dessus),
+- inflammation des membranes enveloppant le cerveau et la moelle épinière 
 (méningite aseptique),
-
-·
-
-réactions cutanées graves :
+- réactions cutanées graves :
 
 o
 
@@ -517,68 +344,29 @@ o
 è
 
 Si vous présentez l’un de ces symptômes, contactez un médecin immédiatement. 
-
-·
-
-éruption cutanée avec des cloques disposées en cercle et des croûtes au niveau du centre ou ayant un aspect de collier de perles (
+- éruption cutanée avec des cloques disposées en cercle et des croûtes au niveau du centre ou ayant un aspect de collier de perles (
 dermatose à IgA linéaire
 ),
-
-·
-
-inflammation du foie (
+- inflammation du foie (
 hépatite
 ),
-
-·
-
-ictère, provoqué par une augmentation du taux sanguin de bilirubine (une substance produite dans le foie), qui donne une coloration jaune à la peau et au blanc des yeux,
-
-·
-
-inflammation des reins,
-
-·
-
-prolongation du temps de coagulation du sang,
-
-·
-
-hyperactivité,
-
-·
-
-convulsions (chez les personnes prenant des doses élevées d’AUGMENTIN ou ayant des problèmes rénaux),
-
-·
-
-langue noire pileuse (
+- ictère, provoqué par une augmentation du taux sanguin de bilirubine (une substance produite dans le foie), qui donne une coloration jaune à la peau et au blanc des yeux,
+- inflammation des reins,
+- prolongation du temps de coagulation du sang,
+- hyperactivité,
+- convulsions (chez les personnes prenant des doses élevées d’AUGMENTIN ou ayant des problèmes rénaux),
+- langue noire pileuse (
 glossophytie
 ).
 
 Effets indésirables pouvant être mis en évidence par les analyses de sang ou d’urine :
-
-·
-
-réduction importante du nombre de globules blancs,
-
-·
-
-faible nombre de globules rouges (
+- réduction importante du nombre de globules blancs,
+- faible nombre de globules rouges (
 anémie hémolytique
 ),
-
-·
-
-taux sanguin élevé de la protéine qui stocke le fer dans l’organisme (en lien avec la LHH, voir ci-dessus),
-
-·
-
-taux sanguins élevés de triglycérides, un type de graisse (en lien avec la LHH, voir ci-dessus),
-
-·
-
-cristaux dans les urines 
+- taux sanguin élevé de la protéine qui stocke le fer dans l’organisme (en lien avec la LHH, voir ci-dessus),
+- taux sanguins élevés de triglycérides, un type de graisse (en lien avec la LHH, voir ci-dessus),
+- cristaux dans les urines 
 entraînant des lésions rénales aiguës
 .
 
@@ -593,8 +381,6 @@ En signalant les effets indésirables, vous contribuez à fournir davantage d’
 
 5. COMMENT CONSERVER AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé ?
 
- Redirection vers le haut de page
-
 Tenir ce médicament hors de la vue et de la portée des enfants.
 
 N’utilisez pas ce médicament après la date de péremption indiquée sur l’emballage ou la plaquette, après EXP. La date de péremption fait référence au dernier jour de ce mois.
@@ -605,23 +391,15 @@ Ne jetez aucun médicament au tout-à-l’égout ou avec les ordures ménagères
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient AUGMENTIN 500 mg/62,5 mg, comprimé pelliculé (Rapport amoxicilline/acide clavulanique : 8/1)
-
-·
-
-Les substances actives sont :
+- Les substances actives sont :
 
 Amoxicilline (sous forme d’amoxicilline trihydratée) ......................................................... 500 mg
 
 Acide clavulanique (sous forme de clavulanate de potassium)......................................... 62,5 mg
 
 Pour un comprimé pelliculé.
-
-·
-
-Les autres composants sont :
+- Les autres composants sont :
 
 Noyau
  : crospovidone, dioxyde de silice, silice colloïdale anhydre, stéarate de magnésium, hydroxypropylcellulose faiblement substituée.

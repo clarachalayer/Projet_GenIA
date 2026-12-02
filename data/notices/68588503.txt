@@ -8,37 +8,19 @@ ANSM - Mis à jour le : 04/03/2024
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 LEVOTHYROX 25 microgrammes comprimé sécable
 
 Lévothyroxine sodique
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement l'intégralité de cette notice avant de prendre ce médicament car elle contient des informations importantes pour vous.
-
-·
-
-Gardez cette notice, vous pourriez avoir besoin de la relire.
-
-·
-
-Si vous avez d’autres questions, interrogez votre médecin ou votre pharmacien.
-
-·
-
-Ce médicament vous a été personnellement prescrit. Ne le donnez pas à d’autres personnes. Il pourrait leur être nocif, même si les signes de leur maladie sont identiques aux vôtres.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou à votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. Voir rubrique 4.
+- Gardez cette notice, vous pourriez avoir besoin de la relire.
+- Si vous avez d’autres questions, interrogez votre médecin ou votre pharmacien.
+- Ce médicament vous a été personnellement prescrit. Ne le donnez pas à d’autres personnes. Il pourrait leur être nocif, même si les signes de leur maladie sont identiques aux vôtres.
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou à votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. Voir rubrique 4.
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que LEVOTHYROX 25 microgrammes comprimé sécable et dans quels cas est-il utilisé ?
 
@@ -55,41 +37,19 @@ Contenu de l’emballage et autres informations.
 
 1. QU’EST-CE QUE LEVOTHYROX 25 microgrammes comprimé sécable ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 Classe pharmacothérapeutique : ce médicament est une hormone thyroïdienne.
 
 Il est préconisé dans les situations suivantes :
-
-·
-
-les hypothyroïdies (insuffisance de sécrétion de la glande thyroïde),
-
-·
-
-circonstances associées ou non à une hypothyroïdie où il est nécessaire de freiner la sécrétion de TSH (hormone qui stimule la glande thyroïde).
+- les hypothyroïdies (insuffisance de sécrétion de la glande thyroïde),
+- circonstances associées ou non à une hypothyroïdie où il est nécessaire de freiner la sécrétion de TSH (hormone qui stimule la glande thyroïde).
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE LEVOTHYROX 25 microgrammes comprimé sécable ?
 
- Redirection vers le haut de page
-
 Ne prenez jamais LEVOTHYROX 25 microgrammes comprimé sécable dans les cas suivants :
-
-·
-
-si vous êtes allergique (hypersensible) à la substance active ou à l’un des autres composants contenus dans ce médicament mentionnés dans la rubrique 6,
-
-·
-
-si vous souffrez d’hyperthyroïdie (ensemble des troubles provoqués par une activité exagérée de la glande thyroïde), en dehors des hyperthyroïdies traitées par des médicaments antithyroïdiens de synthèse, de l’iode 131 ou une chirurgie et nécessitant un traitement substitutif par hormones thyroïdiennes (par exemple dans le cas du traitement au long cours de la maladie de Basedow par l’association antithyroïdien de synthèse + lévothyroxine).
-
-·
-
-En cas de syndrome coronarien aigu ou de myocardite aigüe (inflammation du muscle cardiaque).
-
-·
-
-Si vos glandes surrénales ne fonctionnent pas correctement (insuffisance surrénalienne) et que vous n’avez pas de traitement de substitution adéquat pour cela.
+- si vous êtes allergique (hypersensible) à la substance active ou à l’un des autres composants contenus dans ce médicament mentionnés dans la rubrique 6,
+- si vous souffrez d’hyperthyroïdie (ensemble des troubles provoqués par une activité exagérée de la glande thyroïde), en dehors des hyperthyroïdies traitées par des médicaments antithyroïdiens de synthèse, de l’iode 131 ou une chirurgie et nécessitant un traitement substitutif par hormones thyroïdiennes (par exemple dans le cas du traitement au long cours de la maladie de Basedow par l’association antithyroïdien de synthèse + lévothyroxine).
+- En cas de syndrome coronarien aigu ou de myocardite aigüe (inflammation du muscle cardiaque).
+- Si vos glandes surrénales ne fonctionnent pas correctement (insuffisance surrénalienne) et que vous n’avez pas de traitement de substitution adéquat pour cela.
 
 Ce médicament ne doit généralement pas être utilisé, sauf avis contraire de votre médecin, dans certaines maladies cardiaques lorsqu’elles ne sont pas stabilisées : coronaropathies (maladies des vaisseaux irriguant le cœur), troubles du rythme cardiaque.
 
@@ -101,14 +61,8 @@ Avertissements et précautions
 En règle générale, le traitement doit faire l’objet d’une surveillance clinique et biologique par votre médecin.
 
 Signalez lui toute maladie ancienne ou survenant en cours de traitement, notamment :
-
-·
-
-en cas de maladie cardio-vasculaire, en particulier coronarienne (infarctus du myocarde, angine de poitrine, troubles du rythme cardiaque), ou d’hypertension,
-
-·
-
-si vos glandes surrénales ne fonctionnent pas correctement (insuffisance surrénalienne)
+- en cas de maladie cardio-vasculaire, en particulier coronarienne (infarctus du myocarde, angine de poitrine, troubles du rythme cardiaque), ou d’hypertension,
+- si vos glandes surrénales ne fonctionnent pas correctement (insuffisance surrénalienne)
 .
 
 Dans toutes ces situations, la prescription du traitement par hormones thyroïdiennes se fera au cas par cas et la surveillance des sujets sera particulièrement attentive.
@@ -138,56 +92,20 @@ Autres médicaments et LEVOTHYROX 25 microgrammes, comprimé sécable
 Informez votre médecin, votre dentiste ou votre pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament. Certains médicaments peuvent modifier l’efficacité de LEVOTHYROX 25 microgrammes, comprimé sécable.
 
 II est recommandé de prendre à distance de LEVOTHYROX 25 microgrammes, comprimé sécable (plus de 2 heures si possible) les médicaments suivants :
-
-·
-
-médicaments administrés par voie orale pouvant contenir des sels de fer ou de calcium,
-
-·
-
-médicaments traitant les troubles gastro-intestinaux (résines échangeuses d'ions, Ie sucralfate, les topiques gastro-intestinaux, les antiacides et les adsorbants).
-
-·
-
-le sevelamer, médicament utilisé afin de prévenir I'hyperphosphorémie chez I’hémodialysé.
+- médicaments administrés par voie orale pouvant contenir des sels de fer ou de calcium,
+- médicaments traitant les troubles gastro-intestinaux (résines échangeuses d'ions, Ie sucralfate, les topiques gastro-intestinaux, les antiacides et les adsorbants).
+- le sevelamer, médicament utilisé afin de prévenir I'hyperphosphorémie chez I’hémodialysé.
 
 Une surveillance clinique et biologique et une adaptation si besoin de la posologie de votre traitement, peuvent être nécessaires pendant le traitement par certains médicaments :
-
-·
-
-médicaments anticonvulsivants traitant l'épilepsie
-
-·
-
-médicaments traitant la tuberculose
-
-·
-
-médicaments traitant le paludisme (chloroquine/proguanil)
-
-·
-
-médicaments contenant des œstrogènes, utilisés dans un but non-contraceptif
-
-·
-
-médicaments traitant une infection par le virus du SIDA
-
-·
-
-D'autres substances telles qu’imatinib, sunitinib et orlistat
-
-·
-
-Les inhibiteurs de la pompe à protons (tels que l’oméprazole, l’ésoméprazole, le pantoprazole, le rabéprazole et le lanzoprazole) sont utilisés pour réduire la quantité d’acide produite par l’estomac, ce qui peut réduire l’absorption de la lévothyroxine dans l’intestin et ainsi rendre la substance active moins efficace. Si vous prenez de la lévothyroxine pendant que vous suivez un traitement par inhibiteurs de la pompe à protons, votre médecin devra surveiller votre fonction thyroïdienne et pourrait avoir à ajuster la dose de LEVOTHYROX.
-
-·
-
-produits contenant du millepertuis (médicament à base de plantes).
-
-·
-
-Si vous prenez ou avez récemment pris de la biotine, vous devez informer votre médecin et/ou le personnel de laboratoire lorsque vous vous apprêtez à réaliser des analyses de laboratoire pour contrôler vos taux d’hormones thyroïdiennes. La biotine peut affecter les résultats de vos analyses (voir la rubrique «Avertissements et précautions»).
+- médicaments anticonvulsivants traitant l'épilepsie
+- médicaments traitant la tuberculose
+- médicaments traitant le paludisme (chloroquine/proguanil)
+- médicaments contenant des œstrogènes, utilisés dans un but non-contraceptif
+- médicaments traitant une infection par le virus du SIDA
+- D'autres substances telles qu’imatinib, sunitinib et orlistat
+- Les inhibiteurs de la pompe à protons (tels que l’oméprazole, l’ésoméprazole, le pantoprazole, le rabéprazole et le lanzoprazole) sont utilisés pour réduire la quantité d’acide produite par l’estomac, ce qui peut réduire l’absorption de la lévothyroxine dans l’intestin et ainsi rendre la substance active moins efficace. Si vous prenez de la lévothyroxine pendant que vous suivez un traitement par inhibiteurs de la pompe à protons, votre médecin devra surveiller votre fonction thyroïdienne et pourrait avoir à ajuster la dose de LEVOTHYROX.
+- produits contenant du millepertuis (médicament à base de plantes).
+- Si vous prenez ou avez récemment pris de la biotine, vous devez informer votre médecin et/ou le personnel de laboratoire lorsque vous vous apprêtez à réaliser des analyses de laboratoire pour contrôler vos taux d’hormones thyroïdiennes. La biotine peut affecter les résultats de vos analyses (voir la rubrique «Avertissements et précautions»).
 
 Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.
 
@@ -226,8 +144,6 @@ moins de 1 mmol (23 mg) de sodium par comprimé, c’est-à-dire qu’il est ess
  ».
 
 3. COMMENT PRENDRE LEVOTHYROX 25 microgrammes comprimé sécable ?
-
- Redirection vers le haut de page
 
 Posologie
 
@@ -269,25 +185,11 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
-
-·
-
-aggravation d’une maladie cardiaque (angine de poitrine, insuffisance cardiaque, troubles du rythme cardiaque),
-
-·
-
-signes d’hyperthyroïdie (palpitations, insomnie, excitabilité, tremblements, élévation de la température, sueurs, amaigrissement rapide, diarrhée) : dans ce cas, consultez votre médecin, 
-
-·
-
-chez l’enfant, possibilité d’hypercalciurie (taux de calcium trop élevé dans les urines),
-
-·
-
-possibles réactions allergiques (hypersensibilité). Les signes et symptômes les plus courants sont : éruption cutanée, urticaire, démangeaisons, gonflement du cou et du visage, gêne respiratoire et rougeurs.
+- aggravation d’une maladie cardiaque (angine de poitrine, insuffisance cardiaque, troubles du rythme cardiaque),
+- signes d’hyperthyroïdie (palpitations, insomnie, excitabilité, tremblements, élévation de la température, sueurs, amaigrissement rapide, diarrhée) : dans ce cas, consultez votre médecin, 
+- chez l’enfant, possibilité d’hypercalciurie (taux de calcium trop élevé dans les urines),
+- possibles réactions allergiques (hypersensibilité). Les signes et symptômes les plus courants sont : éruption cutanée, urticaire, démangeaisons, gonflement du cou et du visage, gêne respiratoire et rougeurs.
 
 Déclaration des effets secondaires
 
@@ -298,8 +200,6 @@ https://signalement.social-sante.gouv.fr/
 En signalant les effets indésirables, vous contribuez à fournir davantage d’informations sur la sécurité du médicament.
 
 5. COMMENT CONSERVER levothyrox 25 microgrammes comprimé sécable ?
-
- Redirection vers le haut de page
 
 Tenir ce médicament hors de la vue et de la portée des enfants.
 
@@ -317,21 +217,13 @@ Ne jetez aucun médicament au tout-à-l’égout ou avec les ordures ménagères
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient LEVOTHYROX 25 microgrammes comprimé sécable
-
-·
-
-La substance active est :
+- La substance active est :
 
 Lévothyroxine sodique.................................................................................... 25 microgrammes
 
 Pour un comprimé
-
-·
-
-Les autres composants sont : 
+- Les autres composants sont : 
 
 Mannitol, amidon de maïs, gélatine, croscarmellose sodique, stéarate de magnésium, acide citrique anhydre
 .

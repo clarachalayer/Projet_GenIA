@@ -18,36 +18,20 @@ Avant le 6ème mois ou si vous envisagez une grossesse, vous ne devez pas prendr
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 NUROFEN 200 mg, comprimé enrobé
 
 Ibuprofène
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement cette notice avant de prendre ce médicament. Elle contient des informations importantes pour vous.
 
 Vous devez toujours prendre ce médicament en suivant scrupuleusement les informations fournies dans cette notice ou par votre médecin ou votre pharmacien.
-
-·
-
-Gardez cette notice. Vous pourriez avoir besoin de la relire.
-
-·
-
-Adressez-vous à votre pharmacien pour tout conseil ou information.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
+- Gardez cette notice. Vous pourriez avoir besoin de la relire.
+- Adressez-vous à votre pharmacien pour tout conseil ou information.
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
 Voir rubrique 4.
-
-·
-
-Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après : 
+- Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après : 
 
 - 3 jours chez l’enfant et l'adolescent
 
@@ -56,8 +40,6 @@ Vous devez vous adresser à votre médecin si vous ne ressentez aucune améliora
 Ne laissez pas ce médicament à la portée des enfants.
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que NUROFEN 200mg, comprimé enrobé et dans quels cas est-il utilisé ?
 
@@ -73,8 +55,6 @@ Que contient cette notice ?
 
 1. QU’EST-CE QUE NUROFEN 200 mg, comprimé enrobé ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 AUTRES ANALGESIQUES ET ANTIPYRETIQUES
  - code ATC : 
 M0AE01
@@ -83,8 +63,6 @@ M0AE01
 Ce médicament contient un anti-inflammatoire non stéroïdien : l'ibuprofène. Il est indiqué, chez l'adulte et l'enfant de plus de 20 kg (soit environ 6 ans), dans le traitement de courte durée de la fièvre et/ou des douleurs telles que maux de tête, états grippaux, douleurs dentaires, courbatures et règles douloureuses.
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE NUROFEN 200 mg, comprimé enrobé ?
-
- Redirection vers le haut de page
 
 Ne prenez jamais NUROFEN 200 mg, comprimé enrobé
 
@@ -95,50 +73,17 @@ Au cours des 5 premiers mois de grossesse, vous ne devez pas prendre NUROFEN 200
 Si vous envisagez une grossesse et que vous prenez un AINS, parlez-en à un professionnel de la santé.
 
 Ne prenez jamais NUROFEN 200mg, comprimé enrobé
-
-·
-
-si vous êtes allergique à la substance active ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.
-
-·
-
-antécédents d'allergie ou d'asthme déclenchés par la prise de ce médicament ou d'un médicament apparenté, notamment autres anti-inflammatoires non stéroïdiens, acide acétylsalicylique (aspirine), rhinite, gonflement ou urticaire,
-
-·
-
-Si vous êtes enceinte, à partir du début du 6ème mois de grossesse (au-delà de 24 semaines d’aménorrhée),
-
-·
-
-antécédents de saignements gastro-intestinaux ou d'ulcères liés à des traitements antérieurs par AINS,
-
-·
-
-ulcère ou saignement de l'estomac ou de l'intestin en évolution ou récidivant,
-
-·
-
-hémorragie gastro-intestinale, hémorragie cérébrale ou autre hémorragie en cours,
-
-·
-
-maladie grave du foie,
-
-·
-
-maladie grave des reins,
-
-·
-
-maladie grave du cœur,
-
-·
-
-Lupus érythémateux disséminé,
-
-·
-
-enfant de moins de 6 ans car il peut avaler de travers et s'étouffer.
+- si vous êtes allergique à la substance active ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.
+- antécédents d'allergie ou d'asthme déclenchés par la prise de ce médicament ou d'un médicament apparenté, notamment autres anti-inflammatoires non stéroïdiens, acide acétylsalicylique (aspirine), rhinite, gonflement ou urticaire,
+- Si vous êtes enceinte, à partir du début du 6ème mois de grossesse (au-delà de 24 semaines d’aménorrhée),
+- antécédents de saignements gastro-intestinaux ou d'ulcères liés à des traitements antérieurs par AINS,
+- ulcère ou saignement de l'estomac ou de l'intestin en évolution ou récidivant,
+- hémorragie gastro-intestinale, hémorragie cérébrale ou autre hémorragie en cours,
+- maladie grave du foie,
+- maladie grave des reins,
+- maladie grave du cœur,
+- Lupus érythémateux disséminé,
+- enfant de moins de 6 ans car il peut avaler de travers et s'étouffer.
 
 EN CAS DE DOUTE, IL EST INDISPENSABLE DE DEMANDER L'AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.
 
@@ -154,14 +99,8 @@ Les médicaments anti-inflammatoires/antalgiques comme l'ibuprofène sont suscep
 Discutez de votre traitement avec votre médecin ou votre pharmacien avant de prendre NUROFEN 200 mg comprimé enrobé
 
 si vous :
-
-·
-
-avez des problèmes cardiaques dont une insuffisance cardiaque, de l'angine de poitrine (douleurs thoraciques) ou si vous avez eu une crise cardiaque, un pontage chirurgical, une artériopathie périphérique (mauvaise circulation dans les jambes ou les pieds due à des artères rétrécies ou bloquées) ou toute sorte d'accident vasculaire cérébral (y compris les « mini-AVC » ou accidents ischémiques transitoires (AIT)),
-
-·
-
-avez une tension artérielle élevée, du diabète, un cholestérol élevé, des antécédents familiaux de maladie cardiaque ou d'accident vasculaire cérébral, ou si vous êtes fumeur.
+- avez des problèmes cardiaques dont une insuffisance cardiaque, de l'angine de poitrine (douleurs thoraciques) ou si vous avez eu une crise cardiaque, un pontage chirurgical, une artériopathie périphérique (mauvaise circulation dans les jambes ou les pieds due à des artères rétrécies ou bloquées) ou toute sorte d'accident vasculaire cérébral (y compris les « mini-AVC » ou accidents ischémiques transitoires (AIT)),
+- avez une tension artérielle élevée, du diabète, un cholestérol élevé, des antécédents familiaux de maladie cardiaque ou d'accident vasculaire cérébral, ou si vous êtes fumeur.
 
 Il y a un risque d’insuffisance rénale chez les enfants et adolescents déshydratés.
 
@@ -185,60 +124,24 @@ Si vous êtes une femme, NUROFEN 200 mg, comprimé enrobé peut altérer votre f
 Les sujets âgés présentent un risque plus élevé d'effets indésirables, en particulier pour les hémorragies gastro-intestinales, ulcères et perforations. Les fonctions rénales, hépatiques et cardiaques doivent être étroitement surveillées. La posologie doit être la plus faible possible pendant la durée la plus courte nécessaire au soulagement des symptômes.
 
 AVANT D'UTILISER CE MEDICAMENT, CONSULTEZ VOTRE MEDECIN EN CAS:
-
-·
-
-d'antécédent d'asthme associé à une rhinite chronique, une sinusite chronique ou des polypes dans le nez. L'administration de cette spécialité peut entraîner une crise d'asthme, notamment chez certains sujets allergiques à l'acide acétylsalicylique (aspirine) ou à un anti-inflammatoire non stéroïdien (
+- d'antécédent d'asthme associé à une rhinite chronique, une sinusite chronique ou des polypes dans le nez. L'administration de cette spécialité peut entraîner une crise d'asthme, notamment chez certains sujets allergiques à l'acide acétylsalicylique (aspirine) ou à un anti-inflammatoire non stéroïdien (
 voir rubrique "Ne prenez jamais NUROFEN 200 mg, comprimé enrobé dans les cas suivants"
 ),
-
-·
-
-de troubles de la coagulation, de prise d'un traitement anticoagulant. Ce médicament peut entraîner des manifestations gastro-intestinales graves,
-
-·
-
-d'antécédents digestifs (hernie hiatale, hémorragie digestive, ulcère de l'estomac ou du duodénum anciens),
-
-·
-
-de maladie du cœur, du foie ou du rein,
-
-·
-
-de varicelle. Ce médicament est déconseillé en raison d'exceptionnelles infections graves de la peau,
-
-·
-
-de traitement concomitant avec d'autres médicaments qui augmentent le risque d'ulcère gastroduodénal ou hémorragie, par exemple des corticoïdes oraux, des antidépresseurs (ceux de type ISRS, c'est-à-dire Inhibiteurs Sélectifs de la Recapture de la Sérotonine), des médicaments prévenant la formation de caillots sanguins tels que l'aspirine ou les anticoagulants tels que la warfarine. Si vous êtes dans un de ces cas, consultez votre médecin avant de prendre NUROFEN 200 mg, comprimé enrobé (
+- de troubles de la coagulation, de prise d'un traitement anticoagulant. Ce médicament peut entraîner des manifestations gastro-intestinales graves,
+- d'antécédents digestifs (hernie hiatale, hémorragie digestive, ulcère de l'estomac ou du duodénum anciens),
+- de maladie du cœur, du foie ou du rein,
+- de varicelle. Ce médicament est déconseillé en raison d'exceptionnelles infections graves de la peau,
+- de traitement concomitant avec d'autres médicaments qui augmentent le risque d'ulcère gastroduodénal ou hémorragie, par exemple des corticoïdes oraux, des antidépresseurs (ceux de type ISRS, c'est-à-dire Inhibiteurs Sélectifs de la Recapture de la Sérotonine), des médicaments prévenant la formation de caillots sanguins tels que l'aspirine ou les anticoagulants tels que la warfarine. Si vous êtes dans un de ces cas, consultez votre médecin avant de prendre NUROFEN 200 mg, comprimé enrobé (
 voir rubrique "Prise ou utilisation d'autres médicaments"
 ),
-
-·
-
-de traitement concomitant avec du méthotrexate à des doses supérieures à 20 mg par semaine ou avec du pemetrexed (
+- de traitement concomitant avec du méthotrexate à des doses supérieures à 20 mg par semaine ou avec du pemetrexed (
 voir rubrique "Prise ou utilisation d'autres médicaments"
 ).
-
-·
-
-AU COURS DU TRAITEMENT, EN CAS:
-
-·
-
-de troubles de la vue, PREVENEZ VOTRE MEDECIN,
-
-·
-
-d'hémorragie gastro-intestinale (rejet de sang par la bouche ou dans les selles, coloration des selles en noir), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,
-
-·
-
-d'apparitions de signes cutanés ou muqueux qui ressemblent à une brûlure (rougeur avec bulles ou cloques, ulcérations), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,
-
-·
-
-de signes évocateurs d'allergie à ce médicament, notamment une crise d'asthme ou brusque gonflement du visage et du cou (
+- AU COURS DU TRAITEMENT, EN CAS:
+- de troubles de la vue, PREVENEZ VOTRE MEDECIN,
+- d'hémorragie gastro-intestinale (rejet de sang par la bouche ou dans les selles, coloration des selles en noir), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,
+- d'apparitions de signes cutanés ou muqueux qui ressemblent à une brûlure (rougeur avec bulles ou cloques, ulcérations), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,
+- de signes évocateurs d'allergie à ce médicament, notamment une crise d'asthme ou brusque gonflement du visage et du cou (
 voir rubrique «Quels sont les effets indésirables éventuels?»
 ), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE.
 
@@ -257,74 +160,23 @@ Ce médicament contient un anti-inflammatoire non stéroïdien : l’ibuprofène
 Ce médicament ne doit pas être pris en association au mifamurtide.
 
 Toujours informer votre médecin, dentiste ou pharmacien, si vous prenez un des médicaments suivants en plus de NUROFEN 200 mg, comprimé enrobé:
-
-·
-
-aspirine (acide acétylsalicylique) ou d'autres anti-inflammatoires non stéroïdiens incluant les inhibiteurs sélectifs de la cyclo-oxygénase-2
-
-·
-
-corticostéroïdes, glucocorticoïdes
-
-·
-
-lithium
-
-·
-
-méthotrexate
-
-·
-
-certains antidépresseurs (inhibiteurs sélectifs de la recapture de la sérotonine)
-
-·
-
-pemetrexed
-
-·
-
-ciclosporine, tacrolimus
-
-·
-
-Les médicaments utilisés pour traiter la douleur et l’inflammation (exemple) acide acétylsalicylique à moins que de faibles doses aient été conseillées par le médecin
-
-·
-
-Glycosides cardiaques tels que la digoxine qui sont des médicaments utilisés dans de nombreuses pathologies cardiaques car leurs effets peuvent-être augmentés.
-
-·
-
-Mifépristone (un médicament utilisé pour l’interruption de grossesse). NUROFEN 200mg ne doit pas être utilisé dans les 8-12 jours après la prise de mifépristone, car l’effet de la mifépristone peut être réduit.
-
-·
-
-De la zidovudine (un médicament pour le traitement contre le sida) car avec l'utilisation de NUROFEN 200mg, il existe un risque accru d'hémarthrose et d'hématomes chez les patients hémophiles atteints du VIH.
-
-·
-
-Des quinolones (antibiotiques), étant donné que leur prise peut accroître les risques de convulsions.
-
-·
-
-Nicorandil, 
-
-·
-
-Cobimétinib, 
-
-·
-
-Ténofovir Disoproxil, 
-
-·
-
-Médicaments mixtes adrénergiques-sérotoninergiques, 
-
-·
-
-Pentoxifylline
+- aspirine (acide acétylsalicylique) ou d'autres anti-inflammatoires non stéroïdiens incluant les inhibiteurs sélectifs de la cyclo-oxygénase-2
+- corticostéroïdes, glucocorticoïdes
+- lithium
+- méthotrexate
+- certains antidépresseurs (inhibiteurs sélectifs de la recapture de la sérotonine)
+- pemetrexed
+- ciclosporine, tacrolimus
+- Les médicaments utilisés pour traiter la douleur et l’inflammation (exemple) acide acétylsalicylique à moins que de faibles doses aient été conseillées par le médecin
+- Glycosides cardiaques tels que la digoxine qui sont des médicaments utilisés dans de nombreuses pathologies cardiaques car leurs effets peuvent-être augmentés.
+- Mifépristone (un médicament utilisé pour l’interruption de grossesse). NUROFEN 200mg ne doit pas être utilisé dans les 8-12 jours après la prise de mifépristone, car l’effet de la mifépristone peut être réduit.
+- De la zidovudine (un médicament pour le traitement contre le sida) car avec l'utilisation de NUROFEN 200mg, il existe un risque accru d'hémarthrose et d'hématomes chez les patients hémophiles atteints du VIH.
+- Des quinolones (antibiotiques), étant donné que leur prise peut accroître les risques de convulsions.
+- Nicorandil, 
+- Cobimétinib, 
+- Ténofovir Disoproxil, 
+- Médicaments mixtes adrénergiques-sérotoninergiques, 
+- Pentoxifylline
 
 NUROFEN 200 mg comprimé enrobé est susceptible d'affecter ou d'être affecté par certains autres médicaments. Par exemple :
 
@@ -410,8 +262,6 @@ Ce médicament contient 17,34 mg de sodium (composant principal du sel de cuisin
 
 3. COMMENT PRENDRE NUROFEN 200 mg, comprimé enrobé ?
 
- Redirection vers le haut de page
-
 Veillez à toujours prendre ce médicament en suivant exactement les instructions de cette notice ou les indications de votre médecin, ou pharmacien. Vérifiez auprès de votre médecin ou, pharmacien en cas de doute.
 
 Pour atténuer les symptômes, la dose efficace la plus faible devra être utilisée pendant la durée la plus courte possible. Si vous avez une infection et que les symptômes (tels que fièvre et douleur) persistent ou qu’ils s’aggravent, consultez immédiatement un médecin (voir rubrique 2).
@@ -449,14 +299,8 @@ Les prises systématiques permettent d'éviter les pics de fièvre ou de douleur
 Durée du traitement
 
 La durée d'utilisation est limitée à:
-
-·
-
-3 jours en cas de fièvre,
-
-·
-
-5 jours en cas de douleurs
+- 3 jours en cas de fièvre,
+- 5 jours en cas de douleurs
 
 Chez l’enfant et l’adolescent
 
@@ -487,37 +331,17 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
 
 La liste suivante d’effets indésirables peut se produire si vous êtes traité avec de l'ibuprofène à court terme. Pour le traitement à long terme ou si votre médecin vous prescrit une dose plus élevée, d’avantages des effets indésirables peuvent se produire que ceux qui sont décrits ci-dessous.
 
 Pour évaluer les effets secondaires, on se base sur les fréquences suivantes :
-
-·
-
-Très fréquent: touche plus d'1 utilisateur sur 10
-
-·
-
-Fréquent: touche 1 à 10 utilisateurs sur 100
-
-·
-
-Peu fréquent: touche 1 à 10 utilisateurs sur 1000
-
-·
-
-Rare: touche 1 à 10 utilisateurs sur 10 000
-
-·
-
-Très rare: touche moins d'1 utilisateur sur 10 000
-
-·
-
-Non connu: La fréquence est impossible à estimer d'après les données disponibles
+- Très fréquent: touche plus d'1 utilisateur sur 10
+- Fréquent: touche 1 à 10 utilisateurs sur 100
+- Peu fréquent: touche 1 à 10 utilisateurs sur 1000
+- Rare: touche 1 à 10 utilisateurs sur 10 000
+- Très rare: touche moins d'1 utilisateur sur 10 000
+- Non connu: La fréquence est impossible à estimer d'après les données disponibles
 
 En cas d'apparition de l'un des effets secondaires suivants, ou en cas d'aggravation de l'un d'eux ou si vous remarquez des effets non mentionnés ici, veuillez en informer votre médecin,
 
@@ -598,18 +422,9 @@ plaques rougeâtres non surélevées, en forme de cible ou de circulaires sur le
 
 Non connu 
 : 
-
-·
-
-Complication infectieuse de la peau et des tissus mous pendant la varicelle. Une réaction cutanée sévère appelée syndrome d'hypersensibilité (en anglais : DRESS syndrome) peut survenir. Les symptômes d'hypersensibilité sont : éruption cutanée étendue, fièvre, gonflement des ganglions lymphatiques et augmentation des éosinophiles (un type de globules blancs).
-
-·
-
-Éruption cutanée étendue squameuse rouge avec des masses sous la peau et des cloques principalement situées dans les plis cutanés, sur le tronc et sur les extrémités supérieures, accompagnée de fièvre à l’instauration du traitement (pustulose exanthématique aiguë généralisée). Si vous développez ces symptômes, arrêtez d’utiliser NUROFEN 200 mg, comprimé enrobé et consultez immédiatement un médecin. Voir également rubrique 2.
-
-·
-
-Sensibilité de la peau à la lumière.
+- Complication infectieuse de la peau et des tissus mous pendant la varicelle. Une réaction cutanée sévère appelée syndrome d'hypersensibilité (en anglais : DRESS syndrome) peut survenir. Les symptômes d'hypersensibilité sont : éruption cutanée étendue, fièvre, gonflement des ganglions lymphatiques et augmentation des éosinophiles (un type de globules blancs).
+- Éruption cutanée étendue squameuse rouge avec des masses sous la peau et des cloques principalement situées dans les plis cutanés, sur le tronc et sur les extrémités supérieures, accompagnée de fièvre à l’instauration du traitement (pustulose exanthématique aiguë généralisée). Si vous développez ces symptômes, arrêtez d’utiliser NUROFEN 200 mg, comprimé enrobé et consultez immédiatement un médecin. Voir également rubrique 2.
+- Sensibilité de la peau à la lumière.
 
 Troubles rénaux : 
 
@@ -625,8 +440,6 @@ En signalant les effets indésirables, vous contribuez à fournir davantage d’
 
 5. COMMENT CONSERVER NUROFEN 200 mg, comprimé enrobé ?
 
- Redirection vers le haut de page
-
 Tenir ce médicament hors de la vue et de la portée des enfants.
 
 N’utilisez pas ce médicament après la date de péremption indiquée sur l’emballage. La date de péremption fait référence au dernier jour de ce mois.
@@ -637,13 +450,8 @@ Ne jetez aucun médicament au tout-à-l’égout ou avec les ordures ménagères
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient NUROFEN 200 mg, comprimé enrobé 
-
-·
-
-La substance active est:
+- La substance active est:
 
 Ibuprofène ............................................................................................................................... 200,00 mg
 
@@ -717,37 +525,16 @@ Chez l'adulte et chez l'enfant de plus de 20 kg (environ 6 ans)
 Avec ce médicament, la fièvre doit baisser rapidement. 
 Néanmoins
 :
-
-·
-
-si d'autres signes apparaissent (comme une éruption cutanée),
-
-·
-
-si la fièvre persiste plus de 3 jours ou si elle s'aggrave,
-
-·
-
-si les maux de tête deviennent violents, ou en cas de vomissements,
+- si d'autres signes apparaissent (comme une éruption cutanée),
+- si la fièvre persiste plus de 3 jours ou si elle s'aggrave,
+- si les maux de tête deviennent violents, ou en cas de vomissements,
 
 CONSULTEZ IMMEDIATEMENT VOTRE MEDECIN.
 
 "QUE FAIRE EN CAS DE DOULEUR":
-
-·
-
-En l'absence d'amélioration au bout de 5 jours de traitement,
-
-·
-
-Si la douleur revient régulièrement,
-
-·
-
-Si elle s'accompagne de fièvre,
-
-·
-
-Si elle vous réveille la nuit,
+- En l'absence d'amélioration au bout de 5 jours de traitement,
+- Si la douleur revient régulièrement,
+- Si elle s'accompagne de fièvre,
+- Si elle vous réveille la nuit,
 
 CONSULTEZ IMMEDIATEMENT VOTRE MEDECIN

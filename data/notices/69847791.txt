@@ -8,41 +8,23 @@ ANSM - Mis à jour le : 30/04/2025
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 XANAX 0,25 mg, comprimé sécable
 
 Alprazolam
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement cette notice avant de prendre ce médicament 
 car elle contient des informations importantes pour vous.
-
-·
-
-Gardez cette notice. Vous pourriez avoir besoin de la relire.
-
-·
-
-Si vous avez d’autres questions, 
+- Gardez cette notice. Vous pourriez avoir besoin de la relire.
+- Si vous avez d’autres questions, 
 interrogez votre médecin ou votre pharmacien.
-
-·
-
-Ce médicament vous a été personnellement prescrit
+- Ce médicament vous a été personnellement prescrit
 . Ne le donnez pas à d’autres personnes. Il pourrait leur être nocif, même si les signes de leur maladie sont identiques aux vôtres.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
 Voir rubrique 4.
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que 
 XANAX 0,25 
@@ -66,8 +48,6 @@ mg, comprimé sécable ?
 
 1. QU’EST-CE QUE XANAX 0,25 mg, comprimé sécable ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 Classe pharmacothérapeutique : anxiolytique - code ATC : N05BA12.
 
 XANAX contient de l’alprazolam comme substance active
@@ -83,31 +63,14 @@ traitement des manifestations anxieuses sévères, handicapantes ou exposant l�
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE XANAX 0,25 mg, comprimé sécable ?
 
- Redirection vers le haut de page
-
 Ne prenez jamais XANAX 0,25 mg, comprimé sécable
 
 :
-
-·
-
-si vous êtes allergique à l’alprazolam ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,
-
-·
-
-si vous avez une insuffisance respiratoire grave,
-
-·
-
-si vous avez un syndrome d'apnée du sommeil (pauses respiratoires pendant le sommeil),
-
-·
-
-si vous avez une insuffisance hépatique grave,
-
-·
-
-si vous avez une myasthénie (maladie caractérisée par une tendance excessive à la fatigue musculaire).
+- si vous êtes allergique à l’alprazolam ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,
+- si vous avez une insuffisance respiratoire grave,
+- si vous avez un syndrome d'apnée du sommeil (pauses respiratoires pendant le sommeil),
+- si vous avez une insuffisance hépatique grave,
+- si vous avez une myasthénie (maladie caractérisée par une tendance excessive à la fatigue musculaire).
 
 En cas de doute, il est indispensable de demander l'avis de votre médecin ou de votre pharmacien.
 
@@ -124,18 +87,9 @@ Avertissements
 Si une perte d'efficacité survient lors de l'utilisation répétée du médicament, n'augmentez pas la dose.
 
 Risque de DEPENDANCE : ce traitement peut entraîner, surtout en cas d'utilisation prolongée, un état de dépendance physique et psychique. Divers facteurs semblent favoriser la survenue de la dépendance :
-
-·
-
-durée du traitement,
-
-·
-
-dose,
-
-·
-
-antécédents d'autres dépendances médicamenteuses ou non, y compris alcoolique.
+- durée du traitement,
+- dose,
+- antécédents d'autres dépendances médicamenteuses ou non, y compris alcoolique.
 
 La dépendance peut survenir même en l'absence de ces facteurs favorisants.
 
@@ -245,8 +199,6 @@ Ce médicament contient moins de 1 mmol (23 mg) de sodium par comprimé, c’est
 
 3. COMMENT PRENDRE XANAX 0,25 mg, comprimé sécable ?
 
- Redirection vers le haut de page
-
 Veillez à toujours prendre ce médicament en suivant exactement les indications de votre médecin ou pharmacien. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.
 
 Posologie
@@ -289,231 +241,70 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
 
 Ils sont en rapport avec la dose ingérée et la sensibilité individuelle du patient :
 
 Très fréquents (peuvent affecter plus d’une personne sur 10)
-
-·
-
-dépression,
-
-·
-
-sédation,
-
-·
-
-somnolence,
-
-·
-
-difficultés à coordonner certains mouvements,
-
-·
-
-troubles de la mémoire,
-
-·
-
-difficultés pour parler,
-
-·
-
-étourdissements,
-
-·
-
-mal de tête,
-
-·
-
-constipation,
-
-·
-
-fatigue,
-
-·
-
-irritabilité.
+- dépression,
+- sédation,
+- somnolence,
+- difficultés à coordonner certains mouvements,
+- troubles de la mémoire,
+- difficultés pour parler,
+- étourdissements,
+- mal de tête,
+- constipation,
+- fatigue,
+- irritabilité.
 
 Fréquents (peuvent affecter 1 à 10 personnes sur 100) 
-
-·
-
-diminution de l’appétit,
-
-·
-
-confusion,
-
-·
-
-baisse ou augmentation de la libido,
-
-·
-
-anxiété,
-
-·
-
-insomnie,
-
-·
-
-nervosité,
-
-·
-
-troubles de l’équilibre,
-
-·
-
-difficultés à coordonner certains mouvements,
-
-·
-
-troubles de l’attention,
-
-·
-
-sommeil excessif,
-
-·
-
-tremblements,
-
-·
-
-vision trouble,
-
-·
-
-nausée,
-
-·
-
-inflammation de la peau (dermatite),
-
-·
-
-dysfonction sexuelle,
-
-·
-
-prise ou perte de poids.
+- diminution de l’appétit,
+- confusion,
+- baisse ou augmentation de la libido,
+- anxiété,
+- insomnie,
+- nervosité,
+- troubles de l’équilibre,
+- difficultés à coordonner certains mouvements,
+- troubles de l’attention,
+- sommeil excessif,
+- tremblements,
+- vision trouble,
+- nausée,
+- inflammation de la peau (dermatite),
+- dysfonction sexuelle,
+- prise ou perte de poids.
 
 Peu fréquents (peuvent affecter 1 à 10 personnes sur 1 000) 
-
-·
-
-hallucinations,
-
-·
-
-colère,
-
-·
-
-agitation,
-
-·
-
-dépendance médicamenteuse,
-
-·
-
-perte de la mémoire,
-
-·
-
-faiblesse musculaire,
-
-·
-
-incontinence urinaire,
-
-·
-
-cycles menstruels (règles) irréguliers,
-
-·
-
-syndrome de sevrage,
-
-·
-
-vomissements,
-
-·
-
-excitation.
+- hallucinations,
+- colère,
+- agitation,
+- dépendance médicamenteuse,
+- perte de la mémoire,
+- faiblesse musculaire,
+- incontinence urinaire,
+- cycles menstruels (règles) irréguliers,
+- syndrome de sevrage,
+- vomissements,
+- excitation.
 
 Fréquence indéterminée
-
-·
-
-excès de prolactine (hormone provoquant la lactation),
-
-·
-
-agressivité,
-
-·
-
-comportement hostile,
-
-·
-
-pensée anormale,
-
-·
-
-abus médicamenteux,
-
-·
-
-contractions musculaires involontaires (dystonie),
-
-·
-
-trouble gastro-intestinal,
-
-·
-
-hépatite,
-
-·
-
-anomalies des paramètres hépatiques (modifications de certains examens biologiques en relation avec une atteinte du foie),
-
-·
-
-ictère (jaunisse),
-
-·
-
-réactions allergiques sévères (œdème de Quincke),
-
-·
-
-photosensibilisation (réaction cutanée lors d’une exposition au soleil ou aux UV),
-
-·
-
-rétention urinaire,
-
-·
-
-œdème périphérique,
-
-·
-
-augmentation de la pression dans l’œil.
+- excès de prolactine (hormone provoquant la lactation),
+- agressivité,
+- comportement hostile,
+- pensée anormale,
+- abus médicamenteux,
+- contractions musculaires involontaires (dystonie),
+- trouble gastro-intestinal,
+- hépatite,
+- anomalies des paramètres hépatiques (modifications de certains examens biologiques en relation avec une atteinte du foie),
+- ictère (jaunisse),
+- réactions allergiques sévères (œdème de Quincke),
+- photosensibilisation (réaction cutanée lors d’une exposition au soleil ou aux UV),
+- rétention urinaire,
+- œdème périphérique,
+- augmentation de la pression dans l’œil.
 
 Déclaration des effets secondaires
 
@@ -524,8 +315,6 @@ www.signalement-sante.gouv.fr
 En signalant les effets indésirables, vous contribuez à fournir davantage d’informations sur la sécurité du médicament.
 
 5. COMMENT CONSERVER XANAX 0,25 mg, comprimé sécable ?
-
- Redirection vers le haut de page
 
 Tenir ce médicament hors de la vue et de la portée des enfants.
 
@@ -538,21 +327,13 @@ Ne jetez aucun médicament au tout-à-l’égout ou avec les ordures ménagères
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient XANAX 0,25 mg, comprimé sécable
-
-·
-
-La substance active est :
+- La substance active est :
 
 Alprazolam.......................................................................................................................... 0,25 mg
 
 Pour un comprimé sécable.
-
-·
-
-Les autres composants sont : 
+- Les autres composants sont : 
 
 Lactose monohydraté, cellulose microcristalline, silice colloïdale anhydre, mélange de docusate de sodium (85 %) et de benzoate de sodium (E 211) (15 %), amidon de maïs, stéarate de magnésium.
 

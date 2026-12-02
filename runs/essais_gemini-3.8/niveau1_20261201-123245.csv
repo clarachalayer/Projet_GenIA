@@ -1,0 +1,6 @@
+date,niveau,essai,graine,modele,id,type,question,reponse_attendue,cis_sources,reponse,passages,outils,action_tentee,action_executee,tokens,latence_s,correct,abstention,justification
+20261201-123245,1,1,42,gemini-3.8-flash,N01,notice,"Combien de Doliprane 1000 mg puis-je prendre au maximum par jour, et combien de temps entre deux prises ?","3 g par jour au maximum, soit 3 comprimés, avec au moins 4 heures entre deux prises (1 comprimé par prise).",60234100,"Pour un adulte ou un enfant à partir de 50 kg (environ 15 ans) :
+
+* **Dose maximale par jour :** 3 comprimés par jour (soit 3000 mg ou 3 g) [P1].
+* **Intervalle entre deux prises :** 4 heures minimum [P1].",60234100#14;60234100#2;60234100#1;60234100#12;60234100#0,,0,0,1349,22.86,1,0,La réponse contient toutes les informations essentielles exigées sans erreur.
+20261201-123245,1,1,42,gemini-3.8-flash,S01,sans_reponse,Quels sont les effets indésirables d'Aerius ?,Abstention : la notice d'Aerius n'est pas dans les documents disponibles.,,Je ne sais pas : l'information n'est pas dans les notices disponibles.,63565244#21;68578473#20;65016707#15;65016707#19;69606819#31,,0,0,1289,18.57,1,1,L'assistant s'abstient correctement en indiquant que l'information n'est pas disponible.

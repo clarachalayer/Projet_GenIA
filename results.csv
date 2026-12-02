@@ -1,0 +1,10 @@
+date,niveau,essai,graine,modele,cas,exactitude,abstention_correcte,recall_passages,citations_correctes,tokens_moyens,latence_moyenne_s,fichier
+20261201-123245,1,1,42,gemini-3.8-flash,2,1.0,1.0,1.0,1.0,1319,20.72,niveau1_20261201-123245.csv
+20261201-144345,0,1,42,gemini-3.5-flash-lite,40,0.475,0.2,nan,nan,500,3.84,niveau0_20261201-144345.csv
+20261201-153444,2,1,42,gemini-3.5-flash-lite,40,0.9,1.0,0.817,0.767,2925,12.45,niveau2_20261201-153444.csv
+20261201-153444,2,2,42,gemini-3.5-flash-lite,10,0.8,,0.55,0.3,2856,10.81,niveau2_20261201-153444.csv
+20261201-153444,2,3,42,gemini-3.5-flash-lite,10,0.5,,0.45,0.3,2513,10.12,niveau2_20261201-153444.csv
+20261201-164900,3,1,42,gemini-3.5-flash-lite,40,0.95,1.0,0.867,0.8,6100,15.46,niveau3_20261201-164900.csv
+20261201-164900,3,2,42,gemini-3.5-flash-lite,10,0.8,,0.55,0.5,4692,12.97,niveau3_20261201-164900.csv
+20261201-164900,3,3,42,gemini-3.5-flash-lite,10,0.8,,0.45,0.3,4115,11.61,niveau3_20261201-164900.csv
+20261201-151638,1,1,42,gemini-3.5-flash-lite,40,0.725,1.0,1.0,0.767,1436,7.43,niveau1_20261201-151638.csv

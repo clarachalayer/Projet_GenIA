@@ -8,40 +8,22 @@ ANSM - Mis à jour le : 08/06/2026
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 HUMEX ALLERGIE LORATADINE 10 mg, comprimé
 
 Loratadine
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement cette notice avant de prendre ce médicament car elle contient des informations importantes pour vous.
 
 Vous devez toujours prendre ce médicament en suivant scrupuleusement les informations fournies dans cette notice ou par votre médecin ou votre pharmacien.
-
-·
-
-Gardez cette notice. Vous pourriez avoir besoin de la relire.
-
-·
-
-Adressez-vous à votre pharmacien pour tout conseil ou information.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
+- Gardez cette notice. Vous pourriez avoir besoin de la relire.
+- Adressez-vous à votre pharmacien pour tout conseil ou information.
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
 Voir rubrique 4.
-
-·
-
-Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 3 jours. 
+- Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 3 jours. 
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que HUMEX ALLERGIE LORATADINE 10 mg, comprimé et dans quels cas est-il utilisé ?
 
@@ -57,8 +39,6 @@ Que contient cette notice ?
 
 1. QU’EST-CE QUE HUMEX ALLERGIE LORATADINE 10 mg, comprimé ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 Classe pharmacothérapeutique - code ATC : Antihistaminiques à usage systémique, code ATC : R06AX13
 .
 
@@ -70,13 +50,8 @@ Vous devez vous adresser à votre médecin si vous ne ressentez aucune améliora
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE HUMEX ALLERGIE LORATADINE 10 mg, comprimé ?
 
- Redirection vers le haut de page
-
 Ne prenez jamais HUMEX ALLERGIE LORATADINE 10 mg, comprimé :
-
-·
-
-si vous êtes allergique (hypersensible) à la loratadine ou à l'un des autres composants contenus dans HUMEX ALLERGIE LORATADINE 10 mg, comprimé (voir composition).
+- si vous êtes allergique (hypersensible) à la loratadine ou à l'un des autres composants contenus dans HUMEX ALLERGIE LORATADINE 10 mg, comprimé (voir composition).
 
 Avertissements et précautions
 
@@ -132,8 +107,6 @@ Si votre médecin vous a informé(e) d’une intolérance à certains sucres, co
 
 3. COMMENT PRENDRE HUMEX ALLERGIE LORATADINE 10 mg, comprimé ?
 
- Redirection vers le haut de page
-
 Veillez à toujours prendre ce médicament en suivant exactement les indications de votre médecin ou pharmacien. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.
 
 Réservé UNIQUEMENT à l'adulte et enfants de plus de 30 kg (environ 12 ans).
@@ -172,8 +145,6 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
 
 Les effets indésirables les plus fréquemment rapportés sont la somnolence, les maux de tête, l'augmentation de l'appétit et des difficultés à dormir.
@@ -192,8 +163,6 @@ En signalant les effets indésirables, vous contribuez à fournir davantage d’
 
 5. COMMENT CONSERVER HUMEX ALLERGIE LORATADINE 10 mg, comprimé ?
 
- Redirection vers le haut de page
-
 Tenir ce médicament hors de la vue et de la portée des enfants.
 
 N’utilisez pas ce médicament après la date de péremption indiquée sur la boîte, le flacon ou la plaquette thermoformée. La date de péremption fait référence au dernier jour de ce mois
@@ -209,21 +178,13 @@ les ordures ménagères. Demandez à votre pharmacien d’éliminer les médicam
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient HUMEX ALLERGIE LORATADINE 10 mg, comprimé
-
-·
-
-La substance active est :
+- La substance active est :
 
 Loratadine....................................................................................................................... 10 mg
 
 Pour un comprimé.
-
-·
-
-Les autres composants sont : 
+- Les autres composants sont : 
 
 Lactose monohydraté, cellulose microcristalline, amidon de maïs, stéarate de magnésium.
 
@@ -308,15 +269,9 @@ rhinite allergique
  se traduit par les symptômes suivants : éternuements successifs, écoulement nasal incolore, obstruction nasale (nez bouché), démangeaisons et picotements du nez. Elle peut être accompagnée d'irritations des deux yeux (larmoiements, rougeurs), de la gorge et du nez.
 
 On distingue :
-
-·
-
-Les rhinites allergiques saisonnières
+- Les rhinites allergiques saisonnières
  ou rhume des foins : fréquentes, elles surviennent chaque année à la même saison, lorsque la concentration des pollens augmente dans l'air, et se manifestent généralement pour la première fois pendant l'adolescence. Toutefois, vous pouvez ne pas être allergique à tous les pollens, mais à un ou plusieurs d'entre eux seulement.
-
-·
-
-Les rhinites allergiques perannuelles
+- Les rhinites allergiques perannuelles
  se manifestent tout au long de l'année et dépendent le plus souvent des allergènes domestiques comme les acariens de la poussière, les moisissures, les animaux domestiques.
 
 c) Quelques conseils pratiques
@@ -324,33 +279,12 @@ c) Quelques conseils pratiques
 Faire disparaître l'allergène (l'éviction) est la mesure de choix pour supprimer ou réduire les symptômes de l'allergie.
 
 Pour les allergènes de maison : il est indispensable de prendre des mesures pour réduire la présence d'allergène :
-
-·
-
-Le matelas devra être totalement entouré d'une housse plastique anti-acariens ainsi que les oreillers. Le sommier, sauf s'il est en lattes ou en métal, devra être entouré d'un plastique. Toute la literie devra être lavée deux fois par mois à 60°C si possible,
-
-·
-
-La chambre doit être aérée et nettoyée régulièrement,
-
-·
-
-Sur le sol, on évitera les descentes de lit et les moquettes,
-
-·
-
-Evitez les animaux domestiques,
+- Le matelas devra être totalement entouré d'une housse plastique anti-acariens ainsi que les oreillers. Le sommier, sauf s'il est en lattes ou en métal, devra être entouré d'un plastique. Toute la literie devra être lavée deux fois par mois à 60°C si possible,
+- La chambre doit être aérée et nettoyée régulièrement,
+- Sur le sol, on évitera les descentes de lit et les moquettes,
+- Evitez les animaux domestiques,
 
 Pendant la saison pollinique, il est possible de diminuer l'exposition aux pollens :
-
-·
-
-Dans votre jardin, diversifiez les plantations en évitant les espèces les plus allergisantes (cyprès, thuyas, bouleaux...).
-
-·
-
-Evitez de tondre vous-même le gazon pendant la saison pollinique.
-
-·
-
-Jardinez de préférence avec des lunettes et un masque de protection.
+- Dans votre jardin, diversifiez les plantations en évitant les espèces les plus allergisantes (cyprès, thuyas, bouleaux...).
+- Evitez de tondre vous-même le gazon pendant la saison pollinique.
+- Jardinez de préférence avec des lunettes et un masque de protection.

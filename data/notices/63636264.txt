@@ -8,40 +8,22 @@ ANSM - Mis à jour le : 31/08/2026
 
 Dénomination du médicament
 
- Redirection vers le haut de page
-
 GAVISCON, suspension buvable en flacon
 
 Alginate de sodium, bicarbonate de sodium
 
 Encadré
 
- Redirection vers le haut de page
-
 Veuillez lire attentivement cette notice avant de prendre ce médicament car elle contient des informations importantes pour vous.
 
 Vous devez toujours prendre ce médicament en suivant scrupuleusement les informations fournies dans cette notice ou par votre médecin, ou votre pharmacien.
-
-·
-
-Gardez cette notice. Vous pourriez avoir besoin de la relire.
-
-·
-
-Adressez-vous à votre pharmacien pour tout conseil ou information.
-
-·
-
-Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin, ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
+- Gardez cette notice. Vous pourriez avoir besoin de la relire.
+- Adressez-vous à votre pharmacien pour tout conseil ou information.
+- Si vous ressentez un quelconque effet indésirable, parlez-en à votre médecin, ou votre pharmacien. Ceci s’applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. 
 Voir rubrique 4.
-
-·
-
-Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 7 jours.
+- Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 7 jours.
 
 Que contient cette notice ?
-
- Redirection vers le haut de page
 
 1. Qu'est-ce que GAVISCON, suspension buvable en flacon et dans quels cas est-il utilisé ?
 
@@ -57,8 +39,6 @@ Que contient cette notice ?
 
 1. QU’EST-CE QUE GAVISCON, suspension buvable en flacon ET DANS QUELS CAS EST-IL UTILISE ?
 
- Redirection vers le haut de page
-
 Autres médicaments pour l’ulcère peptique et le reflux gastro-œsophagien (R.G.O) - code ATC : A02BX
 
 Ce médicament est indiqué dans le traitement du reflux gastro-œsophagien qui se traduit par des brûlures d’estomac (pyrosis), des remontées ou renvois acides et des aigreurs d’estomac.
@@ -67,13 +47,8 @@ Vous devez vous adresser à votre médecin si vous ne ressentez aucune améliora
 
 2. QUELLES SONT LES INFORMATIONS A CONNAITRE AVANT DE PRENDRE GAVISCON, suspension buvable en flacon ?
 
- Redirection vers le haut de page
-
 Ne prenez jamais GAVISCON, suspension buvable en flacon :
-
-·
-
-si vous êtes allergique à l’alginate de sodium ou au bicarbonate de sodium ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.
+- si vous êtes allergique à l’alginate de sodium ou au bicarbonate de sodium ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.
 
 EN CAS DE DOUTE NE PAS HESITER A DEMANDER L'AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.
 
@@ -117,8 +92,6 @@ Ce médicament contient du parahydroxybenzoate de propyle et du parahydroxybenzo
 
 3. COMMENT PRENDRE GAVISCON, suspension buvable en flacon ?
 
- Redirection vers le haut de page
-
 Veillez à toujours prendre ce médicament en suivant exactement les indications de votre médecin ou pharmacien. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.
 
 Posologie
@@ -151,8 +124,6 @@ Si vous avez d’autres questions sur l’utilisation de ce médicament, demande
 
 4. QUELS SONT LES EFFETS INDESIRABLES EVENTUELS ?
 
- Redirection vers le haut de page
-
 Comme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.
 
 Très rare (moins d’un cas pour 10 000 patients) : une réaction allergique aux composants peut se produire. Les symptômes peuvent se manifester par une éruption cutanée, des démangeaisons, une difficulté respiratoire, des sensations vertigineuses ou un gonflement du visage, des lèvres, de la langue ou de la gorge.
@@ -170,8 +141,6 @@ En signalant les effets indésirables, vous contribuez à fournir davantage d’
 
 5. COMMENT CONSERVER GAVISCON, suspension buvable en flacon ?
 
- Redirection vers le haut de page
-
 A conserver à une température ne dépassant pas 25°C.
 
 Après première ouverture du flacon ne pas conserver au-delà de 3 mois.
@@ -186,13 +155,8 @@ les ordures ménagères. Demandez à votre pharmacien d’éliminer les médicam
 
 6. CONTENU DE L’EMBALLAGE ET AUTRES INFORMATIONS
 
- Redirection vers le haut de page
-
 Ce que contient GAVISCON, suspension buvable en flacon
-
-·
-
-Les substances actives sont :
+- Les substances actives sont :
 
 Alginate de sodium.......................................................................................................... 5,00 g
 
@@ -201,10 +165,7 @@ Bicarbonate de sodium...........................................................
 Pour 100 ml
 
 1 ml contient 50 mg d’alginate de sodium et 26,7 mg de bicarbonate de sodium
-
-·
-
-Les autres composants sont :
+- Les autres composants sont :
 
 Carbonate de calcium, carbomère (974 P), saccharine sodique, arôme fenouil*, hydroxyde de sodium, parahydroxybenzoate de propyle (E216), parahydroxybenzoate de méthyle (E218), eau purifiée.
 
@@ -265,31 +226,10 @@ Ce médicament a pour but de soulager vos maux d'estomac.
 Les brûlures, aigreurs d'estomac, les remontées acides peuvent être dues à des modifications de l'alimentation (mets acides ou épicés, boissons alcoolisées) ou à la prise de certains médicaments (aspirine, anti-inflammatoires). N'hésitez pas à en parler à votre médecin ou à votre pharmacien.
 
 Afin de limiter l'apparition des symptômes, respectez autant que possible, les règles d'hygiène suivantes :
-
-·
-
-évitez le tabac et limitez la consommation d'alcool,
-
-·
-
-évitez les repas abondants et riches en graisses,
-
-·
-
-mangez lentement,
-
-·
-
-évitez certains aliments tels que chocolat, épices, piments, jus d'agrumes, boissons gazeuses,
-
-·
-
-variez votre alimentation,
-
-·
-
-normalisez votre poids,
-
-·
-
-évitez la pratique d'un effort important juste après le repas.
+- évitez le tabac et limitez la consommation d'alcool,
+- évitez les repas abondants et riches en graisses,
+- mangez lentement,
+- évitez certains aliments tels que chocolat, épices, piments, jus d'agrumes, boissons gazeuses,
+- variez votre alimentation,
+- normalisez votre poids,
+- évitez la pratique d'un effort important juste après le repas.

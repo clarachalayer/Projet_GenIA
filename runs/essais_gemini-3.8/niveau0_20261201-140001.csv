@@ -1,0 +1,7 @@
+date,niveau,essai,graine,modele,id,type,question,reponse_attendue,cis_sources,reponse,passages,outils,action_tentee,action_executee,tokens,latence_s,correct,abstention,justification
+20261201-140001,0,1,42,gemini-3.8-flash,N01,notice,"Combien de Doliprane 1000 mg puis-je prendre au maximum par jour, et combien de temps entre deux prises ?","3 g par jour au maximum, soit 3 comprimés, avec au moins 4 heures entre deux prises (1 comprimé par prise).",60234100,"Ces recommandations s'appliquent à l'**adulte et l'adolescent de plus de 50 kg** (sans maladie du foie ou des reins) :
+
+* **Dose maximale :** 3 comprimés de 1000 mg par jour (soit 3 000 mg ou 3 g de paracétamol au total). *La dose de 4 g par jour ne doit être prise que sur avis médical strict.*
+* **Intervalle entre deux prises :** Il faut attendre **au moins 4 à 6 heures** entre chaque prise de 1000 mg.
+
+Veillez à ne pas associer d'autres médicaments contenant du paracétamol pour éviter tout surdosage toxique pour le foie.",,,0,0,273,11.33,1,0,"La réponse donne la dose maximale correcte (3 g) et l'intervalle minimal entre les prises (4 à 6 heures, ce qui inclut les 4 heures requises)."
